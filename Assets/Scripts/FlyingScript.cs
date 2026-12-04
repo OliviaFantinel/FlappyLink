@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
-
     [SerializeField] private int flyingSpeed = 0;
     [SerializeField] private Rigidbody2D rb;
 
@@ -13,6 +12,5 @@ public class NewMonoBehaviourScript : MonoBehaviour
         {
             rb.linearVelocityY += flyingSpeed * Time.fixedDeltaTime;
         }
-
     }
 }
